@@ -1,0 +1,139 @@
+# Squash: Before a Match
+@description A warm-up for the quarter of an hour before a match, off court: a corridor or the
+  space behind the glass is enough, with no ball. About twelve minutes: raise the pulse, loosen
+  the hips, back and shoulders, rehearse the swing and the split step, three short sharp bursts,
+  then a minute on your match plan. Each part is explained in the pause before it, so the work
+  itself has only tones and a cue or two. Change the match plan to your own cues before you play.
+@speech rate 1.1
+@minimum gap 0:00.8
+@workout squash
+@artwork ../images/squash.jpg
+
+@include ../shared/squash.overtone
+
+// Off court there's room for two quick steps, not a run to the corner: each call is a step or two
+// toward it and straight back, so it comes round faster than the court's paces.
+@define [quick front left]:
+  @say{pan -0.85} Front left
+  +0:00.7 [beep]
+  +0:01.3
+
+@define [quick front right]:
+  @say{pan 0.85} Front right
+  +0:00.7 [beep]
+  +0:01.3
+
+@define [quick back left]:
+  @say{pan -0.85} Back left
+  +0:00.7 [beep]
+  +0:01.3
+
+@define [quick back right]:
+  @say{pan 0.85} Back right
+  +0:00.7 [beep]
+  +0:01.3
+
+@define [quick all]: @random [quick front left], [quick front right], [quick back left], [quick back right]
+
+## Why warm up, explained
+@rest
+Before a match. About twelve minutes, ending as you walk on for the knock-up. The aim is to arrive
+warm, loose and sharp, not tired: nothing here should leave you out of breath for long. Find a
+few metres of space. First, two minutes to raise your pulse.
+
+## Pulse raiser
+--- 2:00
+0:00 [go]
+0:01 Easy jog on the spot, or up and down the corridor.
+20% Side-shuffles. Stay low, feet never cross.
+40% Carioca. Let the hips turn.
+60% Skips, driving the knee up.
+80% Small quick hops on the balls of the feet.
+-0:05 Five seconds.
+---
+[stop]
+
+## Mobility, explained
+@rest
+Now three minutes of mobility: moving through the ranges a squash lunge needs, not holding
+stretches. Holding a stretch now takes the spring out of the legs. Big, controlled movements,
+breathing out on the effort.
+
+## Mobility
+--- 3:00
+0:00 [go]
+0:01 Leg swings, front to back. Hold something if you need to. Switch legs at the beep.
+15% [beep]
+28% Leg swings across the body. Switch legs at the beep.
+43% [beep]
+56% Walking lunges, turning the chest over the front knee.
+75% Hips: step over a high gate, then back under it.
+88% Shoulders and wrists: big arm circles, then roll the wrists.
+-0:05 Five seconds.
+---
+[stop]
+
+## Shadow swings, explained
+@rest
+Shadow swings. A full swing with no ball, to put the shape back into the arm before the
+knock-up. Grip, prep, rotate, swish, follow, then a step back to the T. Racket high in the prep,
+high in the finish. Forehands first.
+
+## Shadow swings
+--- 1:30
+0:00 [go]
+0:01 Forehands. Turn the shoulders, not just the arm.
+33% Swish. Hear the racket.
+50% Backhands now. Chin over the front shoulder.
+83% Finish high, and back to the T.
+---
+[stop]
+
+## Split steps, explained
+@rest
+Split steps. A small hop as the opponent hits, landing on both feet, ready to push off either
+way. Late split steps are where drops get away. As each call comes, split, take two quick steps
+that way, swing on the beep, and come straight back. Easy first, then quicker.
+
+## Split steps
+--- 2:00
+0:00 [go]
+0:01 @random{fill, no repeats} [easy all]
+50% Quicker now. Move to the side of the ball, don't chase it.
++0:00.5 @random{fill, no repeats} [quick all]
+---
+[stop]
+
+## Sharpeners, explained
+@rest
+Three sharpeners: ten seconds as quick as you can, then a full rest. This wakes up the fast
+fibres without tiring them. Every rep is a full split step and a real push off.
+
+## Sharpeners
+--- 1:30
+0:00 [go]
+0:01 @random{fill, no repeats} [quick all]
+0:10 [stop]
++0:00.5 Rest. Walk, and breathe.
+-0:03 [countdown]
+0:30 [go]
+0:31 @random{fill, no repeats} [quick all]
+0:40 [stop]
++0:00.5 Rest. Last one next.
+-0:03 [countdown]
+1:00 [go]
+1:01 @random{fill, no repeats} [quick all]
+1:10 [stop]
++0:00.5 Good. Let the breathing settle.
+---
+
+## Match plan
+--- 1:00
+0:00 Stand still. A slow breath in through the nose, and a longer one out.
++0:06 Once more.
++0:08 Three things for this match.
++0:01 One. Recover just behind the T, not deep.
++0:02 Two. Length by height, not by force: a racket head above the service line.
++0:02 Three. Stay engaged: split step on every shot, even when you're tired.
+-0:08 Walk on for the knock-up. Enjoy it.
+---
