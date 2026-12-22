@@ -1,0 +1,213 @@
+# Squash solo - Phase 2 B: Attack
+@description Solo practice for one court, about 55 minutes, on taking the ball early and choosing
+  when to go short. It starts with leading the swing with the elbow, scoring the swing and not the
+  shot, then straight volleys, volleys to length or short, scored drops, drop or lob, a pattern
+  round all four corners, and a scored game, with ghosting that asks which shot to play. Play
+  sessions A and B in turn. Hit every target in two of these sessions in a row to move up.
+@speech rate 1.1
+@minimum gap 0:00.8
+@workout squash
+@artwork ../images/squash.jpg
+@include ../shared/squash.overtone
+
+## Intro
+Phase two, session B: attack. Today's technique focus is leading with the elbow. In the two elbow
+drills, only the elbow counts. Let the shot suffer, and let the rally break. After that, choose
+every shot. Attack when you're early and balanced. Probe with good length when you're level. Defend,
+high and slow, when you're late. Hit every target in two of these sessions in a row to move up.
+
+@include ../exercises/squash/movement-warm-up.overtone
+@include ../exercises/squash/figure-of-eight-warm-up.overtone
+
+## Forehand focus: elbow first
+@track Out of 10
+Forehand focus, elbow first, three minutes. One thing only: straight drives where the elbow leads
+and the racket head trails. From racket up, bring your elbow forward in front of your hip, with the
+butt of the racket pointing at the ball. Then let the forearm and racket head whip through, last.
+The first half minute is slow swings with no ball. Then feed yourself one drive at a time, and later
+keep them going. Ignore where the ball goes. In the last forty-five seconds, score ten swings by the
+elbow, not the shot.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+5% Elbow, then racket.
+17% Now with a ball, one at a time.
+33% Forget the ball. Did the elbow go first?
+50% Keep them going. If it breaks, feed again, elbow first.
+62% Loose grip. The racket head comes late.
+-0:45 Score ten swings. Only the elbow counts.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Backhand focus: elbow first
+@track Out of 10
+Backhand focus, elbow first, three minutes. One thing only: straight drives where the elbow leads
+and the racket head trails. From racket up behind your head, bring your elbow down and forward
+toward the ball, with the butt of the racket pointing at it. Then straighten the arm, and let the
+racket head whip through, last. The first half minute is slow swings with no ball. Then feed
+yourself one drive at a time, and later keep them going. Ignore where the ball goes. In the last
+forty-five seconds, score ten swings by the elbow, not the shot.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+5% Elbow, then racket.
+17% Now with a ball, one at a time.
+33% Forget the ball. Did the elbow go first?
+50% Keep them going. If it breaks, feed again, elbow first.
+62% Loose grip. The racket head comes late.
+-0:45 Score ten swings. Only the elbow counts.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Forehand volley runs
+@track Volleys
+Forehand volley runs, three minutes. From halfway to the short line, a metre or so off the side
+wall. Straight volleys in groups of three: two at the service line, then one a racket length above
+it. Keep them close to the side wall. In the last minute, count your best run at any height. Once
+you reach twenty in two sessions, start from three-quarters of the way back.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Racket high. Punch, don't swing.
+27% On the line, on the line, high.
+46% Racket back up before the ball reaches the wall.
+-1:00 Ladder check. Count your best run. Target: twenty.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Backhand volley runs
+@track Volleys
+Backhand volley runs, three minutes. From halfway to the short line, a metre or so off the side
+wall. Straight volleys in groups of three: two at the service line, then one a racket length above
+it. Keep them close to the side wall. In the last minute, count your best run at any height. Once
+you reach twenty in two sessions, start from three-quarters of the way back.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Racket high. Punch, then extend up.
+27% On the line, on the line, high.
+46% Racket back up before the ball reaches the wall.
+-1:00 Ladder check. Count your best run. Target: twenty.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Forehand volley, deep or short
+@track Out of 6
+Forehand volley, deep or short, three minutes. Near the short line. Hit yourself a high, soft ball
+down the wall, and volley it straight and deep, bouncing first behind the short line. Collect it,
+and go again. After a minute, volley the next ones short, into the front corner. In the last minute,
+choose as the ball comes: well in front of you, short; anything else, deep.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Shoulders to the side wall. Straight, not across.
+33% Now short. Soft hands, open face.
+50% Racket up early. Above the ball.
+-1:00 Ladder check. Choose each one. Score the next six. Target: four out of six, the right choice and a good shot.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Backhand volley, deep or short
+@track Out of 6
+Backhand volley, deep or short, three minutes. Near the short line. Hit yourself a high, soft ball
+down the wall, and volley it straight and deep, bouncing first behind the short line. Collect it,
+and go again. After a minute, volley the next ones short, into the front corner. In the last minute,
+choose as the ball comes: well in front of you, short; anything else, deep.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Shoulders to the side wall. Straight, not across.
+33% Now short. Soft hands, open face.
+50% Racket up early. Above the ball.
+-1:00 Ladder check. Choose each one. Score the next six. Target: four out of six, the right choice and a good shot.
+-0:10 Ten seconds.
+---
+[stop]
+
+@include ../exercises/squash/forehand-drops.overtone
+@include ../exercises/squash/backhand-drops.overtone
+
+## Drop or lob
+@track Out of 6
+Drop or lob, five minutes. From the T, feed a ball into the front right corner, a different height
+and pace each time, and go after it. Balanced, with the ball in front of you: drop. Stretched, or
+the ball is low and close to the wall: lob. Say drop or lob before you swing. Get back to the T
+before you collect the ball. Halfway, switch to the front left. In the last minute and a quarter,
+score six.
++0:00.5 [countdown]
+--- 5:00
+0:00 [go]
+7% Say it, then play it.
+20% Stretched is always a lob.
+34% Stop your feet before the drop.
+50% Switch to the front left.
+65% Drop sitting up? Aim lower, and hit it softer.
+-1:15 Ladder check. Score the next six. Target: four out of six, called early and played well.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Ghosting: early or late, all six
+Ghosting, early or late, all six positions, three minutes. Say your choice out loud as you move:
+attack, probe or defend. Early at the front or in the middle, attack short. Early at the back, probe
+with a straight drive. Late anywhere, defend, high and deep. Swing on the beep, and get back to the
+T for the next call.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+0:01 @random{fill, no repeats} [choose front], [choose middle], [choose back]
+27% Rest. Choose before you arrive.
+-0:03 [countdown]
+36% @random{fill, no repeats} [choose front], [choose middle], [choose back]
+62% Rest. Elbow first on every swing at the back.
+-0:03 [countdown]
+71% @random{fill, no repeats} [choose front], [choose middle], [choose back]
+---
+[stop]
+
+## Boast, drop, drive
+Boast, drop, drive, four minutes. A pattern round all four corners. From the back right, boast to
+the front left. Run in, and play a straight drop. Move up to it, and drive it high and soft down the
+left wall. Follow it back, and boast from the back left to the front right. Drop, drive, and start
+again. Let the ball bounce twice when you need to, and restart with a hand feed whenever it breaks
+down.
++0:00.5 [countdown]
+--- 4:00
+0:00 [go]
+7% Boast soft and high, so you can reach it.
+22% Racket up as you run.
+40% Drive it high. It's your time to get back.
+58% Balanced for the drop. Then go.
+76% Slow the ball down, not your feet.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Earn it game
+@track Points
+Earn it game, five minutes. You against the court, first to eleven. Each point is two straight
+drives bouncing first behind the short line, then a softer one that comes up near the short line.
+Now choose. Balanced, drop it, and it must bounce twice before the short line. Not balanced, play it
+deep. The right choice and a good shot win you the point. A short drive, a miss, or a drop played
+off balance gives it to the court. Forehand one point, backhand the next.
++0:00.5 [countdown]
+--- 5:00
+0:00 [go]
+8% Say the score. Breathe. Start.
+35% Not there? Play it deep. That's a good choice.
+65% One thought on every drive. Elbow first.
+-0:30 Last points. Target: reach eleven before the court does, or be ahead now.
+-0:10 Ten seconds.
+---
+[stop]
+
+@include ../exercises/squash/cool-down.overtone
+
+## Finish
++0:01.5 That's session B. Next time, back to session A, build. Well done.
+--- 0:01

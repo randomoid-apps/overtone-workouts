@@ -173,3 +173,72 @@
 @define [slow stance middle]:
   @random [slow open middle left], [slow closed middle left],
     [slow open middle right], [slow closed middle right]
+
+// A position and how you get there, at medium pace. Early is balanced, with time to attack; late is
+// stretched, to defend, and its beep comes sooner.
+@define [early front left]:
+  @say{pan -0.85} Front left, early.
+  +0:02.2 [beep]
+  +0:02.4
+
+@define [early front right]:
+  @say{pan 0.85} Front right, early.
+  +0:02.2 [beep]
+  +0:02.4
+
+@define [early middle left]:
+  @say{pan -0.85} Middle left, early.
+  +0:01.4 [beep]
+  +0:01.8
+
+@define [early middle right]:
+  @say{pan 0.85} Middle right, early.
+  +0:01.4 [beep]
+  +0:01.8
+
+@define [early back left]:
+  @say{pan -0.85} Back left, early.
+  +0:02 [beep]
+  +0:02.3
+
+@define [early back right]:
+  @say{pan 0.85} Back right, early.
+  +0:02 [beep]
+  +0:02.3
+
+@define [late front left]:
+  @say{pan -0.85} Front left, late.
+  +0:01.7 [beep]
+  +0:02.4
+
+@define [late front right]:
+  @say{pan 0.85} Front right, late.
+  +0:01.7 [beep]
+  +0:02.4
+
+@define [late middle left]:
+  @say{pan -0.85} Middle left, late.
+  +0:01 [beep]
+  +0:01.8
+
+@define [late middle right]:
+  @say{pan 0.85} Middle right, late.
+  +0:01 [beep]
+  +0:01.8
+
+@define [late back left]:
+  @say{pan -0.85} Back left, late.
+  +0:01.5 [beep]
+  +0:02.3
+
+@define [late back right]:
+  @say{pan 0.85} Back right, late.
+  +0:01.5 [beep]
+  +0:02.3
+
+@define [choose front]:
+  @random [early front left], [early front right], [late front left], [late front right]
+@define [choose middle]:
+  @random [early middle left], [early middle right], [late middle left], [late middle right]
+@define [choose back]:
+  @random [early back left], [early back right], [late back left], [late back right]

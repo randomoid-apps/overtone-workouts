@@ -1,0 +1,248 @@
+# Squash solo - Phase 2 A: Build
+@description Solo practice for one court, about 55 minutes, on building the rally and getting out of
+  trouble. It starts with body rotation, scoring the swing and not the shot, then drives at a set
+  pace, the ball behind you in the back corners, lobs when stretched, the serve and return, and a
+  scored game, with ghosting that asks which shot to play. Play sessions A and B in turn. Hit every
+  target in two of these sessions in a row to move up.
+@speech rate 1.1
+@minimum gap 0:00.8
+@workout squash
+@artwork ../images/squash.jpg
+@include ../shared/squash.overtone
+
+## Intro
+Phase two, session A: build. Today's technique focus is rotation. In the two rotation drills, only
+the turn counts. Let the shot suffer, and let the rally break. After that, every shot has a job.
+Attack when you're early and balanced. Probe with good length when you're level. Defend, high and
+slow, when you're late. Hit every target in two of these sessions in a row to move up.
+
+@include ../exercises/squash/movement-warm-up.overtone
+@include ../exercises/squash/figure-of-eight-warm-up.overtone
+
+## Forehand focus: rotation
+@track Out of 10
+Forehand focus, rotation, three minutes. One thing only: your body starts the swing. Turn your
+shoulders back until your chest faces the side wall or beyond. Then turn your hips and chest through
+the ball, and let the arm follow. Finish with your chest toward the front wall. The first half
+minute is slow swings with no ball. Then feed yourself one drive at a time, and later keep them
+going. Ignore where the ball goes. In the last forty-five seconds, score ten swings by the turn, not
+the shot.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+5% Turn back. Turn through. The arm comes last.
+17% Now with a ball, one at a time.
+33% Forget the ball. Did your chest turn?
+50% Keep them going. If it breaks, feed again, and turn.
+62% Even more turn than feels natural.
+-0:45 Score ten swings. Only the turn counts.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Backhand focus: rotation
+@track Out of 10
+Backhand focus, rotation, three minutes. One thing only: your body starts the swing. Turn until your
+right shoulder points toward the back corner and your back shows to the front wall. Then unwind your
+hips and shoulders into the ball, and let the arm follow. Finish with your chest toward the front
+corner, not swung right round. The first half minute is slow swings with no ball. Then feed yourself
+one drive at a time, and later keep them going. Ignore where the ball goes. In the last forty-five
+seconds, score ten swings by the turn, not the shot.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+5% Show your back. Unwind. The arm comes last.
+17% Now with a ball, one at a time.
+33% Forget the ball. Did your shoulders turn?
+50% Keep them going. If it breaks, feed again, and turn.
+62% Even more turn than feels natural.
+-0:45 Score ten swings. Only the turn counts.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Forehand drive pace
+@track Best run
+Forehand drive pace, three minutes. Find your probing pace, then hold it. Aim every drive a racket
+head above the service line, in a lane about a racket length off the side wall. Start easy, bouncing
+in the service box. Then keep the same height, and swing a little faster each time, until the first
+bounce is just behind the box. That's probing pace. Halfway, attacking pace: just under the service
+line, fast enough to bounce behind the box again. The last minute is a run at probing pace. A high,
+slow one ends the run.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+5% Turn first. Easy swing.
+14% Same height. Faster swing. Move the bounce back.
+27% Behind the box? That's probing pace. Hold it.
+48% Attacking pace. Faster means more turn, not more arm.
+-1:00 Ladder check. Probing pace. Count your best run bouncing behind the service box. Target: ten.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Backhand drive pace
+@track Best run
+Backhand drive pace, three minutes. Find your probing pace, then hold it. Aim every drive a racket
+head above the service line, in a lane about a racket length off the side wall. Start easy, bouncing
+in the service box. Then keep the same height, and swing a little faster each time, until the first
+bounce is just behind the box. That's probing pace. Halfway, attacking pace: just under the service
+line, fast enough to bounce behind the box again. The last minute is a run at probing pace. A high,
+slow one ends the run.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+5% Turn first. Easy swing.
+14% Same height. Faster swing. Move the bounce back.
+27% Behind the box? That's probing pace. Hold it.
+48% Attacking pace. Faster means more turn, not more arm.
+-1:00 Ladder check. Probing pace. Count your best run bouncing behind the service box. Target: ten.
+-0:10 Ten seconds.
+---
+[stop]
+
+// The stances for a ball that has got past a right-hander.
+## Forehand behind you
+@track Out of 6
+Forehand behind you, three minutes. In the back right, in an open stance: face the back corner,
+right foot nearest the back wall and last to land. Drop the ball toward the side wall, level with
+your right heel, and hit it soft and high, straight down the wall. After a minute, go to the short
+line, hit a high, soft drive that goes past you, move back with it, and play it the same way. The
+last minute is your ladder check.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Open stance. Drop the racket head.
+33% Now from the short line. Let it go past you, and go with it.
+50% High and straight. You're buying time.
+-1:00 Ladder check. Score the next six. Target: four out of six, straight, bouncing first behind the short line.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Backhand behind you
+@track Out of 6
+Backhand behind you, three minutes. In the back left, in a closed stance: back turned toward the
+front wall, right foot across toward the back corner and last to land. Drop the ball toward the side
+wall, level with your right heel, and hit it soft and high, straight down the wall. After a minute,
+go to the short line, hit a high, soft drive that goes past you, move back with it, and play it the
+same way. The last minute is your ladder check.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Closed stance, right foot across. Drop the racket head.
+33% Now from the short line. Let it go past you, and go with it.
+50% High and straight. You're buying time.
+-1:00 Ladder check. Score the next six. Target: four out of six, straight, bouncing first behind the short line.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Forehand lob on the stretch
+@track Out of 6
+Forehand lob on the stretch, three minutes. From the T, feed a soft ball short into the front right
+corner. Move after it, reach it in a long lunge, and lob it straight, high above the service line,
+so it dies in the back corner. Let it go, get back to the T, and collect it. The last minute is your
+ladder check.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Get the racket under the ball. Open face.
+28% Low to high. Lift it, don't hit it.
+46% Too low? Aim nearer the out line.
+-1:00 Ladder check. Score the next six. Target: four out of six, bouncing first behind the service box.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Backhand lob on the stretch
+@track Out of 6
+Backhand lob on the stretch, three minutes. From the T, feed a soft ball short into the front left
+corner. Move after it, reach it in a long lunge, and lob it straight, high above the service line,
+so it dies in the back corner. Let it go, get back to the T, and collect it. The last minute is your
+ladder check.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% Get the racket under the ball. Open face.
+28% Low to high. Lift it, don't hit it.
+46% Too low? Aim nearer the out line.
+-1:00 Ladder check. Score the next six. Target: four out of six, bouncing first behind the service box.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Serve and return
+Serve and return, four minutes. Start in the right box. Serve high, touching the side wall, then
+move to the T and split step. After a minute, the return: stand behind the left box,
+hit yourself a high, soft ball toward the back left corner, and volley it straight down the wall
+before it gets there. Halfway, serve from the left box, then return from behind the right.
++0:00.5 [countdown]
+--- 4:00
+0:00 [go]
+6% High, and wide enough to touch the side wall.
+25% Now the return, on the left. Racket up before the ball comes.
+37% Straight and deep. Then up to the T.
+50% Switch. Serve from the left box.
+75% Now the return, on the right. Straight, not across.
+88% Can't volley it? Let it bounce, and lift it straight.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Ghosting: early or late, all six
+Ghosting, early or late, all six positions, three minutes. Say your choice out loud as you move:
+attack, probe or defend. Early at the front or in the middle, attack short. Early at the back, probe
+with a straight drive. Late anywhere, defend, high and deep. Swing on the beep, and get back to the
+T for the next call.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+0:01 @random{fill, no repeats} [choose front], [choose middle], [choose back]
+27% Rest. Choose before you arrive.
+-0:03 [countdown]
+36% @random{fill, no repeats} [choose front], [choose middle], [choose back]
+62% Rest. Turn your shoulders on every swing.
+-0:03 [countdown]
+71% @random{fill, no repeats} [choose front], [choose middle], [choose back]
+---
+[stop]
+
+## Drives and a cross-court lob
+Drives and a cross-court lob, three minutes. At the back of the right service box. Three straight
+drives, then a high cross-court lob to the back left. Follow it across, play three straight backhand
+drives there, and lob back. Use the time the lob gives you: walk through the T, look at the front
+wall, and arrive ready. Collect the ball and restart whenever it breaks down.
++0:00.5 [countdown]
+--- 3:00
+0:00 [go]
+8% One, two, three, lob.
+33% High enough to walk through the T.
+58% Drives at probing pace. Only the lob is slow.
+80% Breathe out on the lob.
+-0:10 Ten seconds.
+---
+[stop]
+
+## Length game
+@track Points
+Length game, four minutes. You against the court, first to nine. Four straight drives in a row,
+all bouncing first behind the short line and inside the width of the service box, win you a point.
+One short, loose or missed gives the court a point. Forehand one point, backhand the next. Say the
+score out loud before each one, and take a breath.
++0:00.5 [countdown]
+--- 4:00
+0:00 [go]
+8% Say the score. Breathe. Start.
+35% Probing pace. Go high and slow only when you're late.
+65% One thought on every shot. Turn.
+-0:30 Last points. Target: reach nine before the court does, or be ahead now.
+-0:10 Ten seconds.
+---
+[stop]
+
+@include ../exercises/squash/cool-down.overtone
+
+## Finish
++0:01.5 That's session A. Next time, session B, attack. Well done.
+--- 0:01
